@@ -1,2 +1,12 @@
-fastapi
-uvicorn
+# Virtual environment
+.venv/
+
+# IDE files
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
